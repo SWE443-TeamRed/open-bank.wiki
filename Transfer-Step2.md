@@ -1,0 +1,1 @@
+![Transfer Step2](https://github.com/SWE443-TeamRed/open-bank/blob/master/Mockups/TransferStep2.png?raw=true)
