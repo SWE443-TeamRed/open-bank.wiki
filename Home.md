@@ -1,1 +1,1 @@
-![Home](https://github.com/SWE443-TeamRed/open-bank/blob/master/Mockups/Home.png?raw=true)
+![Home](https://github.com/SWE443-TeamRed/open-bank/blob/UI_Design/Mockups/Home.png?raw=true)
