@@ -1,1 +1,1 @@
-![Transfer Step4](https://github.com/SWE443-TeamRed/open-bank/blob/master/Mockups/TransferStep4.png?raw=true)
+![Transfer Step4](https://github.com/SWE443-TeamRed/open-bank/blob/master/open-bank/Mockups/TransferStep4.png?raw=true)
