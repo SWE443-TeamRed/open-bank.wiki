@@ -1,1 +1,1 @@
-![Register](https://github.com/SWE443-TeamRed/open-bank/blob/master/Mockups/Register.png?raw=true)
+![Register](https://github.com/SWE443-TeamRed/open-bank/blob/master/open-bank/Mockups/Register.png?raw=true)
