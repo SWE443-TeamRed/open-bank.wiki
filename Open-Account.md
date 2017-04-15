@@ -1,0 +1,1 @@
+![Open Account](https://github.com/SWE443-TeamRed/open-bank/blob/UI_Design/open-bank/Mockups/OpenAccount.png?raw=true)
