@@ -1,1 +1,1 @@
-![Menu](https://github.com/SWE443-TeamRed/open-bank/blob/master/open-bank/Mockups/Menu.png?raw=true)
+![Menu](https://github.com/SWE443-TeamRed/open-bank/blob/UI_Design/open-bank/Mockups/Menu.png?raw=true)
