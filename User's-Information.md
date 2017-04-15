@@ -1,0 +1,1 @@
+![User's Information](https://github.com/SWE443-TeamRed/open-bank/blob/UI_Design/open-bank/Mockups/UserInfo.png?raw=true)
