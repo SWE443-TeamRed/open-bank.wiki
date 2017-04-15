@@ -1,1 +1,1 @@
-![Transaction Log](https://github.com/SWE443-TeamRed/open-bank/blob/master/open-bank/Mockups/TranscationLog.png?raw=true)
+![Transaction Log](https://github.com/SWE443-TeamRed/open-bank/blob/UI_Design/open-bank/Mockups/TransactionLog.png?raw=true)
