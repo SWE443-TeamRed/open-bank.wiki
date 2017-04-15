@@ -1,1 +1,1 @@
-![Contacts](https://github.com/SWE443-TeamRed/open-bank/blob/master/open-bank/Mockups/Contacts.png?raw=true)
+![Contacts](https://github.com/SWE443-TeamRed/open-bank/blob/UI_Design/open-bank/Mockups/Contacts.png?raw=true)
