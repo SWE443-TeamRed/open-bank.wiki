@@ -1,1 +1,1 @@
-![Home](https://github.com/SWE443-TeamRed/open-bank/blob/master/open-bank/Mockups/Home.png?raw=true)
+![Android Homepage](https://github.com/SWE443-TeamRed/open-bank/blob/UI_Design/open-bank/Mockups/AndroidHomepage.png)![Home](https://github.com/SWE443-TeamRed/open-bank/blob/master/open-bank/Mockups/Home.png?raw=true)
