@@ -1,1 +1,1 @@
-![Menu](https://github.com/SWE443-TeamRed/open-bank/blob/UI_Design/open-bank/Mockups/Menu.png?raw=true)
+![Android Side Menu](https://github.com/SWE443-TeamRed/open-bank/blob/UI_Design/open-bank/Mockups/AndroidSideMenu.png)![Menu](https://github.com/SWE443-TeamRed/open-bank/blob/UI_Design/open-bank/Mockups/Menu.png?raw=true)
