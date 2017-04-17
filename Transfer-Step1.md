@@ -1,1 +1,1 @@
-![Transfer Step1](https://github.com/SWE443-TeamRed/open-bank/blob/master/open-bank/Mockups/TransferStep1.png?raw=true)
+![](https://github.com/SWE443-TeamRed/open-bank/blob/UI_Design/open-bank/Mockups/AndroidTransfer.png)![Transfer Step1](https://github.com/SWE443-TeamRed/open-bank/blob/master/open-bank/Mockups/TransferStep1.png?raw=true)
