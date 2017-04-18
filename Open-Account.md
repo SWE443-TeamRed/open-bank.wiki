@@ -1,1 +1,1 @@
-![Open Account](https://github.com/SWE443-TeamRed/open-bank/blob/UI_Design/open-bank/Mockups/OpenAccount.png?raw=true)
+![Open Account](https://github.com/SWE443-TeamRed/open-bank/blob/UI_Design/open-bank/Mockups/Screenshot_2017-04-17-22-41-48.png?raw=true)
