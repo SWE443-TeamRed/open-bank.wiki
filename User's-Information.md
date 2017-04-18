@@ -1,1 +1,1 @@
-![User's Information](https://github.com/SWE443-TeamRed/open-bank/blob/UI_Design/open-bank/Mockups/UserInfo.png?raw=true)
+![User's Information](https://github.com/SWE443-TeamRed/open-bank/blob/UI_Design/open-bank/Mockups/Screenshot_2017-04-17-22-42-05.png?raw=true)
